@@ -1,0 +1,686 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APALECO - Interactive Medical Devices for Cognitive Care</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#3B82F6',
+secondary: '#10B981'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+},
+fontFamily: {
+'inter': ['Inter', 'sans-serif'],
+'pacifico': ['Pacifico', 'serif']
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'Inter', sans-serif;
+}
+.hero-bg {
+background-image: url('https://readdy.ai/api/search-image?query=Innovative%20healthcare%20technology%20workspace%20with%20bright%20natural%20lighting%2C%20modern%20medical%20device%20interface%20glowing%20softly%2C%20elderly%20patient%20reaching%20towards%20interactive%20touchscreen%20displaying%20colorful%20therapeutic%20games%2C%20family%20member%20watching%20with%20smile%2C%20contemporary%20medical%20facility%20with%20floor-to-ceiling%20windows%2C%20hopeful%20atmosphere%2C%20cutting-edge%20assistive%20technology%2C%20warm%20professional%20environment&width=1920&height=1080&seq=hero002&orientation=landscape');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+</style>
+</head>
+<body class="bg-white">
+<!-- Navigation -->
+<nav class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<div class="text-2xl font-pacifico text-primary">APALECO</div>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Solutions</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Research</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">Impact Studies</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">8 Essential Facts</a>
+<a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">Contact Us</button>
+</div>
+<div class="md:hidden">
+<button class="text-gray-700">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="hero-bg relative min-h-screen flex items-center">
+<div class="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-transparent"></div>
+<div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="max-w-2xl">
+<div class="flex items-center space-x-3 mb-6">
+<div class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
+European Medical Device Certified
+</div>
+<div class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-medium">
+AP-HP Partnership
+</div>
+</div>
+<h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+Interactive Medical Devices for
+<span class="text-primary">Cognitive Care</span>
+</h1>
+<p class="text-xl text-gray-600 mb-8 leading-relaxed">
+Certified European Medical Devices designed in partnership with AP-HP to improve quality of life for people with cognitive disorders through autonomous, non-pharmacological solutions based on hospital research.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-600 transition-colors text-lg font-medium whitespace-nowrap">
+Discover Our Solutions
+</button>
+<button class="border-2 border-gray-300 text-gray-700 px-8 py-4 !rounded-button hover:border-primary hover:text-primary transition-colors text-lg font-medium whitespace-nowrap">
+View Impact Studies
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Indicators -->
+<section class="py-16 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-12">
+<h2 class="text-3xl font-bold text-gray-900 mb-4">Trusted by Healthcare Professionals Worldwide</h2>
+<p class="text-lg text-gray-600">Certified medical devices backed by rigorous research and clinical validation</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+<div class="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
+<i class="ri-shield-check-line text-2xl text-primary"></i>
+</div>
+<h3 class="font-semibold text-gray-900 mb-2">EU Medical Device</h3>
+<p class="text-sm text-gray-600">DM 1.13 Certified</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+<div class="w-16 h-16 mx-auto mb-4 bg-secondary/10 rounded-full flex items-center justify-center">
+<i class="ri-hospital-line text-2xl text-secondary"></i>
+</div>
+<h3 class="font-semibold text-gray-900 mb-2">AP-HP Partnership</h3>
+<p class="text-sm text-gray-600">Research Collaboration</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+<div class="w-16 h-16 mx-auto mb-4 bg-blue-100 rounded-full flex items-center justify-center">
+<i class="ri-microscope-line text-2xl text-blue-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900 mb-2">Clinical Research</h3>
+<p class="text-sm text-gray-600">Evidence-Based</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-sm text-center">
+<div class="w-16 h-16 mx-auto mb-4 bg-green-100 rounded-full flex items-center justify-center">
+<i class="ri-heart-pulse-line text-2xl text-green-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900 mb-2">Patient Care</h3>
+<p class="text-sm text-gray-600">Quality of Life Focus</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Target Audience Solutions -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Solutions for Every Care Setting</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Our interactive activity tables serve diverse healthcare environments, from clinical settings to home care, supporting patients with Alzheimer's, Parkinson's, and ASD.
+</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Healthcare Professionals -->
+<div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl">
+<div class="w-16 h-16 bg-primary rounded-xl flex items-center justify-center mb-6">
+<i class="ri-stethoscope-line text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Healthcare Professionals</h3>
+<p class="text-gray-600 mb-6">
+Evidence-based therapeutic tools designed for clinical environments. Enhance patient engagement and track cognitive progress with our certified medical devices.
+</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Clinical assessment tools</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Progress tracking analytics</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-primary"></i>
+</div>
+<span class="text-gray-700">Customizable therapy protocols</span>
+</li>
+</ul>
+<button class="w-full bg-primary text-white py-3 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">
+Explore Clinical Solutions
+</button>
+</div>
+<!-- Institutional Decision-makers -->
+<div class="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-2xl">
+<div class="w-16 h-16 bg-secondary rounded-xl flex items-center justify-center mb-6">
+<i class="ri-building-line text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Healthcare Institutions</h3>
+<p class="text-gray-600 mb-6">
+Scalable solutions for hospitals, care facilities, and rehabilitation centers. Improve patient outcomes while optimizing operational efficiency and staff resources.
+</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-secondary"></i>
+</div>
+<span class="text-gray-700">Multi-device management</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-secondary"></i>
+</div>
+<span class="text-gray-700">ROI optimization tools</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-secondary"></i>
+</div>
+<span class="text-gray-700">Staff training programs</span>
+</li>
+</ul>
+<button class="w-full bg-secondary text-white py-3 !rounded-button hover:bg-emerald-600 transition-colors whitespace-nowrap">
+Request Institutional Demo
+</button>
+</div>
+<!-- Family Caregivers -->
+<div class="bg-gradient-to-br from-orange-50 to-amber-50 p-8 rounded-2xl">
+<div class="w-16 h-16 bg-orange-500 rounded-xl flex items-center justify-center mb-6">
+<i class="ri-heart-line text-2xl text-white"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Family Caregivers</h3>
+<p class="text-gray-600 mb-6">
+Empower families with intuitive tools for home-based cognitive care. Reduce caregiver burden while maintaining meaningful connections with your loved ones.
+</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-orange-500"></i>
+</div>
+<span class="text-gray-700">Easy-to-use interface</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-orange-500"></i>
+</div>
+<span class="text-gray-700">Family engagement activities</span>
+</li>
+<li class="flex items-start space-x-3">
+<div class="w-5 h-5 flex items-center justify-center mt-0.5">
+<i class="ri-check-line text-orange-500"></i>
+</div>
+<span class="text-gray-700">24/7 support resources</span>
+</li>
+</ul>
+<button class="w-full bg-orange-500 text-white py-3 !rounded-button hover:bg-orange-600 transition-colors whitespace-nowrap">
+Learn About Home Care
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Activity Tables Showcase -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<div class="inline-flex items-center space-x-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-award-line"></i>
+</div>
+<span>Award-Winning Technology</span>
+</div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">
+Revolutionary Interactive Activity Tables
+</h2>
+<p class="text-lg text-gray-600 mb-8">
+Our certified medical devices combine cutting-edge touchscreen technology with evidence-based therapeutic protocols. Designed specifically for patients with cognitive disorders, these tables provide autonomous, engaging activities that promote cognitive stimulation and social interaction.
+</p>
+<div class="grid grid-cols-2 gap-6 mb-8">
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">95%</div>
+<div class="text-sm text-gray-600">Patient Engagement Rate</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-secondary mb-2">40%</div>
+<div class="text-sm text-gray-600">Reduced Caregiver Burden</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-orange-500 mb-2">200+</div>
+<div class="text-sm text-gray-600">Healthcare Facilities</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-purple-500 mb-2">15+</div>
+<div class="text-sm text-gray-600">Countries Served</div>
+</div>
+</div>
+<button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-600 transition-colors text-lg font-medium whitespace-nowrap">
+View Product Demo
+</button>
+</div>
+<div class="relative">
+<div class="rounded-2xl overflow-hidden shadow-2xl">
+<img
+src="https://readdy.ai/api/search-image?query=Interactive%20touchscreen%20table%20in%20modern%20healthcare%20facility%2C%20elderly%20patient%20using%20digital%20interface%2C%20colorful%20cognitive%20games%20displayed%20on%20screen%2C%20healthcare%20professional%20supervising%2C%20bright%20medical%20environment%2C%20advanced%20medical%20technology%2C%20patient%20engagement%20therapy&width=800&height=600&seq=product001&orientation=landscape"
+alt="Interactive Activity Table in Use"
+class="w-full h-full object-cover object-top"
+>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-lg">
+<div class="flex items-center space-x-3">
+<div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+<i class="ri-check-line text-xl text-green-600"></i>
+</div>
+<div>
+<div class="font-semibold text-gray-900">Certified Medical Device</div>
+<div class="text-sm text-gray-600">EU DM 1.13 Compliant</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Scientific Credibility -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Built on Scientific Excellence</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Our solutions are grounded in rigorous hospital research and validated through extensive clinical studies in partnership with leading medical institutions.
+</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8 mb-16">
+<div class="text-center">
+<div class="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-flask-line text-3xl text-blue-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Clinical Research</h3>
+<p class="text-gray-600">
+Developed through extensive research at AP-HP hospitals, ensuring evidence-based therapeutic approaches for cognitive care.
+</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-user-heart-line text-3xl text-green-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Patient-Centered Design</h3>
+<p class="text-gray-600">
+Every feature is designed with patient needs in mind, focusing on accessibility, engagement, and therapeutic value.
+</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-6">
+<i class="ri-brain-line text-3xl text-purple-600"></i>
+</div>
+<h3 class="text-xl font-semibold text-gray-900 mb-4">Cognitive Science</h3>
+<p class="text-gray-600">
+Activities are based on proven cognitive rehabilitation techniques and neuroplasticity research principles.
+</p>
+</div>
+</div>
+<div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 md:p-12">
+<div class="grid md:grid-cols-2 gap-8 items-center">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Partnership with AP-HP</h3>
+<p class="text-gray-600 mb-6">
+Our collaboration with Assistance Publique - Hôpitaux de Paris (AP-HP), Europe's largest hospital system, ensures our devices meet the highest standards of medical excellence and clinical efficacy.
+</p>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+<i class="ri-hospital-fill text-xl text-white"></i>
+</div>
+<div>
+<div class="font-semibold text-gray-900">AP-HP Research Partner</div>
+<div class="text-sm text-gray-600">Since 2018</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<img
+src="https://readdy.ai/api/search-image?query=Modern%20medical%20research%20laboratory%2C%20scientists%20analyzing%20cognitive%20therapy%20data%20on%20computers%2C%20clinical%20research%20environment%2C%20medical%20professionals%20in%20white%20coats%2C%20advanced%20healthcare%20technology%2C%20professional%20medical%20setting&width=600&height=400&seq=research001&orientation=landscape"
+alt="Research Partnership"
+class="rounded-xl shadow-lg object-cover object-top w-full h-64"
+>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Impact and Results -->
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Real Impact, Measurable Results</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Our devices have transformed the lives of thousands of patients and their families, providing quantifiable improvements in cognitive function and quality of life.
+</p>
+</div>
+<div class="grid lg:grid-cols-3 gap-8 mb-16">
+<!-- Testimonial 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<div class="flex items-center space-x-4 mb-6">
+<img
+src="https://readdy.ai/api/search-image?query=Professional%20female%20doctor%20in%20white%20coat%2C%20middle-aged%20healthcare%20professional%2C%20confident%20medical%20expert%2C%20clean%20medical%20background%2C%20professional%20headshot%2C%20trustworthy%20appearance&width=80&height=80&seq=doctor001&orientation=squarish"
+alt="Dr. Sarah Mitchell"
+class="w-16 h-16 rounded-full object-cover object-top"
+>
+<div>
+<div class="font-semibold text-gray-900">Dr. Sarah Mitchell</div>
+<div class="text-sm text-gray-600">Neurologist, Memory Care Center</div>
+</div>
+</div>
+<p class="text-gray-600 italic mb-4">
+"The APALECO tables have revolutionized our approach to cognitive therapy. We've seen remarkable improvements in patient engagement and cognitive function scores across our Alzheimer's program."
+</p>
+<div class="flex space-x-1">
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<div class="flex items-center space-x-4 mb-6">
+<img
+src="https://readdy.ai/api/search-image?query=Caring%20family%20caregiver%2C%20middle-aged%20woman%20with%20warm%20smile%2C%20compassionate%20expression%2C%20home%20care%20setting%2C%20natural%20lighting%2C%20trustworthy%20appearance&width=80&height=80&seq=caregiver001&orientation=squarish"
+alt="Maria Rodriguez"
+class="w-16 h-16 rounded-full object-cover object-top"
+>
+<div>
+<div class="font-semibold text-gray-900">Maria Rodriguez</div>
+<div class="text-sm text-gray-600">Family Caregiver</div>
+</div>
+</div>
+<p class="text-gray-600 italic mb-4">
+"My father with Parkinson's has found new joy in the interactive activities. The device gives him independence while providing me peace of mind about his cognitive engagement."
+</p>
+<div class="flex space-x-1">
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<div class="flex items-center space-x-4 mb-6">
+<img
+src="https://readdy.ai/api/search-image?query=Professional%20healthcare%20administrator%2C%20male%20hospital%20director%20in%20business%20attire%2C%20confident%20leadership%20appearance%2C%20medical%20facility%20background%2C%20professional%20headshot&width=80&height=80&seq=admin001&orientation=squarish"
+alt="James Thompson"
+class="w-16 h-16 rounded-full object-cover object-top"
+>
+<div>
+<div class="font-semibold text-gray-900">James Thompson</div>
+<div class="text-sm text-gray-600">Care Facility Director</div>
+</div>
+</div>
+<p class="text-gray-600 italic mb-4">
+"The ROI has been exceptional. Staff efficiency improved by 30%, and resident satisfaction scores reached all-time highs since implementing APALECO devices."
+</p>
+<div class="flex space-x-1">
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+<i class="ri-star-fill text-yellow-400"></i>
+</div>
+</div>
+</div>
+<!-- Impact Statistics -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="bg-white p-6 rounded-xl shadow-sm">
+<div class="text-4xl font-bold text-primary mb-2">10,000+</div>
+<div class="text-gray-600">Patients Served</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm">
+<div class="text-4xl font-bold text-secondary mb-2">85%</div>
+<div class="text-gray-600">Improvement in Cognitive Scores</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm">
+<div class="text-4xl font-bold text-orange-500 mb-2">200+</div>
+<div class="text-gray-600">Healthcare Facilities</div>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm">
+<div class="text-4xl font-bold text-purple-500 mb-2">98%</div>
+<div class="text-gray-600">Customer Satisfaction</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Non-Pharmacological Innovation -->
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<img
+src="https://readdy.ai/api/search-image?query=Elderly%20patient%20enjoying%20interactive%20digital%20therapy%2C%20non-pharmacological%20treatment%2C%20natural%20healing%20approach%2C%20peaceful%20healthcare%20environment%2C%20holistic%20medical%20care%2C%20patient%20smiling%20while%20using%20technology&width=700&height=500&seq=therapy001&orientation=landscape"
+alt="Non-Pharmacological Therapy"
+class="rounded-2xl shadow-2xl object-cover object-top w-full h-96"
+>
+<div class="absolute -top-6 -left-6 bg-secondary text-white p-4 rounded-xl shadow-lg">
+<div class="text-2xl font-bold">100%</div>
+<div class="text-sm">Drug-Free</div>
+</div>
+</div>
+<div>
+<div class="inline-flex items-center space-x-2 bg-secondary/10 text-secondary px-4 py-2 rounded-full text-sm font-medium mb-6">
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-leaf-line"></i>
+</div>
+<span>Non-Pharmacological Approach</span>
+</div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">
+Autonomous, Drug-Free Therapeutic Solutions
+</h2>
+<p class="text-lg text-gray-600 mb-8">
+Our innovative approach focuses on natural cognitive stimulation without pharmaceutical intervention. This autonomous system reduces dependency on medications while promoting genuine engagement and cognitive improvement through interactive activities.
+</p>
+<div class="space-y-6 mb-8">
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center mt-1">
+<i class="ri-brain-line text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-2">Cognitive Stimulation</h4>
+<p class="text-gray-600">Evidence-based activities designed to enhance memory, attention, and executive function through engaging interactions.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center mt-1">
+<i class="ri-user-smile-line text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-2">Social Interaction</h4>
+<p class="text-gray-600">Multi-user capabilities promote social engagement and reduce isolation among patients with cognitive disorders.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-8 h-8 bg-secondary/10 rounded-full flex items-center justify-center mt-1">
+<i class="ri-settings-3-line text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-2">Personalized Adaptation</h4>
+<p class="text-gray-600">AI-driven personalization adjusts difficulty levels and content based on individual patient capabilities and progress.</p>
+</div>
+</div>
+</div>
+<button class="bg-secondary text-white px-8 py-4 !rounded-button hover:bg-emerald-600 transition-colors text-lg font-medium whitespace-nowrap">
+Learn About Our Approach
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20 bg-gradient-to-r from-primary to-blue-600 text-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-4xl font-bold mb-6">Ready to Transform Cognitive Care?</h2>
+<p class="text-xl mb-8 max-w-3xl mx-auto opacity-90">
+Join hundreds of healthcare facilities worldwide in providing innovative, evidence-based cognitive therapy solutions. Contact us today to schedule a demonstration.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-white text-primary px-8 py-4 !rounded-button hover:bg-gray-100 transition-colors text-lg font-medium whitespace-nowrap">
+Schedule Demo
+</button>
+<button class="border-2 border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:text-primary transition-colors text-lg font-medium whitespace-nowrap">
+Download Brochure
+</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-900 text-white py-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-8 mb-12">
+<div class="md:col-span-2">
+<div class="text-3xl font-pacifico text-primary mb-4">APALECO</div>
+<p class="text-gray-300 mb-6 max-w-md">
+Certified European Medical Devices designed in partnership with AP-HP to improve quality of life for people with cognitive disorders through innovative, non-pharmacological solutions.
+</p>
+<div class="flex space-x-4">
+<div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+<i class="ri-linkedin-fill"></i>
+</div>
+<div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+<i class="ri-twitter-fill"></i>
+</div>
+<div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors cursor-pointer">
+<i class="ri-youtube-fill"></i>
+</div>
+</div>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Solutions</h3>
+<ul class="space-y-3 text-gray-300">
+<li><a href="#" class="hover:text-white transition-colors">Healthcare Professionals</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Healthcare Institutions</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Family Caregivers</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Product Demo</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Resources</h3>
+<ul class="space-y-3 text-gray-300">
+<li><a href="#" class="hover:text-white transition-colors">8 Essential Facts</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Impact Studies</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Clinical Research</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Support Center</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+<div class="text-gray-400 text-sm">
+© 2025 APALECO. All rights reserved. | EU Medical Device DM 1.13 Certified
+</div>
+<div class="flex space-x-6 text-sm text-gray-400 mt-4 md:mt-0">
+<a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+<a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+<a href="#" class="hover:text-white transition-colors">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+<script id="navigation-mobile">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuButton = document.querySelector('.md\\:hidden button');
+if (mobileMenuButton) {
+mobileMenuButton.addEventListener('click', function() {
+console.log('Mobile menu clicked');
+});
+}
+});
+</script>
+<script id="smooth-scrolling">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href').substring(1);
+const targetElement = document.getElementById(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<script id="button-interactions">
+document.addEventListener('DOMContentLoaded', function() {
+const buttons = document.querySelectorAll('button');
+buttons.forEach(button => {
+button.addEventListener('click', function() {
+this.style.transform = 'scale(0.98)';
+setTimeout(() => {
+this.style.transform = 'scale(1)';
+}, 150);
+});
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'Ae56skeQ6VzG3jEgSXtNeA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
